@@ -142,7 +142,7 @@ def main():
         # It prevents the program from accepting wrong input and shows an error message
         # asking the user to choose a valid option from the menu.
         else:
-            print("Invalid selection. Choose 1-4")
+            print("Invalid selection. Choose 1-4.")
 
 
 # runs the program
