@@ -31,7 +31,7 @@ def main():
         choice = input("Select an option (1-4): ")
 
         
-          #if the choice is 1 it displays available tickets  and their prices.
+          # displays available tickets  and their prices.
         if choice == '1':
 
             print("\nAvailable Tickets:")
@@ -71,7 +71,7 @@ def main():
         elif choice == '2':
 
             if not ticket_orders:
-                print("No ticket orders found.") # if user selects option 2 and if there's not any order it throws a message .
+                print("No ticket orders found.") #  if there's not any order it throws a message .
                 continue
 
             # if theres order it displays with ticket type, quantity unit price and subtotal.
@@ -79,7 +79,7 @@ def main():
             print("-" * 50)
 
      
-            # loop which go through all the orders stored in the ticket_orders list and calculates subtotal for each order and displays it.
+            # calculate and display subtotal for each order 
             for order in ticket_orders:
                 subtotal = order['quantity'] * order['price']
                 print(f"{order['type']:<15} {order['quantity']:<10} ${order['price']:<14.2f} ${subtotal:<10.2f}")
@@ -95,12 +95,12 @@ def main():
             # # Calculate the total cost of all ticket orders
             total = sum(o['quantity'] * o['price'] for o in ticket_orders)
 
-            # if total cost is greater than 200 it applies 10% discount and stores the discounted amount in the variable 'discount'. If total is less than 200 discount remains 0.
+            # applying 10% discount if total cost is 200$ or more
             discount = 0
             if total >= 200:
                 discount = total * 0.10
 
-            # in the final amount it subtracts the  total amount with the discount amount and stores in variable name final.
+            #  subtracts the  total amount with the discount amount and stores in variable name final.
             final = total - discount
 
             # Display billing summary
